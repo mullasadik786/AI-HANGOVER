@@ -1,0 +1,6 @@
+{
+  "name": "AI Hangover Curer",
+  "description": "An interactive playground showcasing how Cognee prevents AI stateless memory loss with a persistent hybrid graph-vector memory layer, supporting 22 official Indian languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
